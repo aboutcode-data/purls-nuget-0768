@@ -44,3 +44,5 @@
 - pkg:nuget/CloudStreams.Core.Api.Client@0.84.0
 - pkg:nuget/CloudStreams.Core.Api.Client@0.87.0
 - pkg:nuget/CloudStreams.Core.Api.Client@0.9.0
+- pkg:nuget/CloudStreams.Core.Api.Client@0.92.0
+- pkg:nuget/CloudStreams.Core.Api.Client@0.95.0
