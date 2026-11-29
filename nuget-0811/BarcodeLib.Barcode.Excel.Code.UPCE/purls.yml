@@ -23,3 +23,5 @@
 - pkg:nuget/BarcodeLib.Barcode.Excel.Code.UPCE@8.0.0.17
 - pkg:nuget/BarcodeLib.Barcode.Excel.Code.UPCE@8.0.0.26
 - pkg:nuget/BarcodeLib.Barcode.Excel.Code.UPCE@8.0.0.27
+- pkg:nuget/BarcodeLib.Barcode.Excel.Code.UPCE@8.0.0.41
+- pkg:nuget/BarcodeLib.Barcode.Excel.Code.UPCE@8.0.0.45
