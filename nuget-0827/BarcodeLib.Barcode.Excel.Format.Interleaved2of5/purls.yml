@@ -23,3 +23,5 @@
 - pkg:nuget/BarcodeLib.Barcode.Excel.Format.Interleaved2of5@8.0.0.17
 - pkg:nuget/BarcodeLib.Barcode.Excel.Format.Interleaved2of5@8.0.0.26
 - pkg:nuget/BarcodeLib.Barcode.Excel.Format.Interleaved2of5@8.0.0.27
+- pkg:nuget/BarcodeLib.Barcode.Excel.Format.Interleaved2of5@8.0.0.41
+- pkg:nuget/BarcodeLib.Barcode.Excel.Format.Interleaved2of5@8.0.0.45

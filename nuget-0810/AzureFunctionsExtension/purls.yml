@@ -4,3 +4,6 @@
 - pkg:nuget/AzureFunctionsExtension@1.0.1
 - pkg:nuget/AzureFunctionsExtension@1.0.2
 - pkg:nuget/AzureFunctionsExtension@2.0.0-beta1
+- pkg:nuget/AzureFunctionsExtension@2.0.0-beta7
+- pkg:nuget/AzureFunctionsExtension@2.0.0-beta8
+- pkg:nuget/AzureFunctionsExtension@2.1.0
