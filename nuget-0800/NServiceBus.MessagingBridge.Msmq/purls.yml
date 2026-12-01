@@ -7,3 +7,5 @@
 - pkg:nuget/NServiceBus.MessagingBridge.Msmq@4.0.1
 - pkg:nuget/NServiceBus.MessagingBridge.Msmq@4.0.2
 - pkg:nuget/NServiceBus.MessagingBridge.Msmq@4.0.3
+- pkg:nuget/NServiceBus.MessagingBridge.Msmq@4.0.6
+- pkg:nuget/NServiceBus.MessagingBridge.Msmq@5.1.1
