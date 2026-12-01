@@ -17,6 +17,10 @@
 - pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.11.242-main
 - pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.11.243-main
 - pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.13.274-main
+- pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.13.279-node-coverage-p
+- pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.14.290-main
+- pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.14.291-main
+- pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.14.292-main
 - pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.8.164-main
 - pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.8.165-main
 - pkg:nuget/Credfeto.Build.Node.Server.linux-x64@0.0.8.172-main
