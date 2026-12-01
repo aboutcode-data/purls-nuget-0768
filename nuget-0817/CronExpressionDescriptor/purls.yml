@@ -93,3 +93,5 @@
 - pkg:nuget/CronExpressionDescriptor@2.7.1
 - pkg:nuget/CronExpressionDescriptor@2.8.0
 - pkg:nuget/CronExpressionDescriptor@2.9.0
+- pkg:nuget/CronExpressionDescriptor@3.6.0
+- pkg:nuget/CronExpressionDescriptor@3.7.0
