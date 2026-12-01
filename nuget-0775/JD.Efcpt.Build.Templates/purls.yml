@@ -9,3 +9,8 @@
 - pkg:nuget/JD.Efcpt.Build.Templates@0.15.49
 - pkg:nuget/JD.Efcpt.Build.Templates@0.21.0
 - pkg:nuget/JD.Efcpt.Build.Templates@0.24.0
+- pkg:nuget/JD.Efcpt.Build.Templates@0.25.10
+- pkg:nuget/JD.Efcpt.Build.Templates@0.25.14
+- pkg:nuget/JD.Efcpt.Build.Templates@0.25.21
+- pkg:nuget/JD.Efcpt.Build.Templates@0.25.23
+- pkg:nuget/JD.Efcpt.Build.Templates@0.26.6
