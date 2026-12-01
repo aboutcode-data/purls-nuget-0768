@@ -228,6 +228,7 @@
 - pkg:nuget/StrawberryShake.Blazor@13.9.14-p.1
 - pkg:nuget/StrawberryShake.Blazor@13.9.15
 - pkg:nuget/StrawberryShake.Blazor@13.9.2
+- pkg:nuget/StrawberryShake.Blazor@13.9.21
 - pkg:nuget/StrawberryShake.Blazor@13.9.3
 - pkg:nuget/StrawberryShake.Blazor@13.9.4
 - pkg:nuget/StrawberryShake.Blazor@13.9.5
@@ -550,6 +551,7 @@
 - pkg:nuget/StrawberryShake.Blazor@15.1.17
 - pkg:nuget/StrawberryShake.Blazor@15.1.2
 - pkg:nuget/StrawberryShake.Blazor@15.1.2-p.1
+- pkg:nuget/StrawberryShake.Blazor@15.1.22
 - pkg:nuget/StrawberryShake.Blazor@15.1.3
 - pkg:nuget/StrawberryShake.Blazor@15.1.4
 - pkg:nuget/StrawberryShake.Blazor@15.1.4-p.1
