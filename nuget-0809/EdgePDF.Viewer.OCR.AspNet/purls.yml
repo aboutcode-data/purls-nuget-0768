@@ -7,3 +7,6 @@
 - pkg:nuget/EdgePDF.Viewer.OCR.AspNet@12.3.5.31
 - pkg:nuget/EdgePDF.Viewer.OCR.AspNet@12.3.5.38
 - pkg:nuget/EdgePDF.Viewer.OCR.AspNet@12.3.5.40
+- pkg:nuget/EdgePDF.Viewer.OCR.AspNet@12.3.5.44
+- pkg:nuget/EdgePDF.Viewer.OCR.AspNet@12.3.5.56
+- pkg:nuget/EdgePDF.Viewer.OCR.AspNet@12.3.5.59
