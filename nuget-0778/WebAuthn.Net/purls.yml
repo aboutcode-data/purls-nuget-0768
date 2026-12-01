@@ -10,3 +10,6 @@
 - pkg:nuget/WebAuthn.Net@1.3.2
 - pkg:nuget/WebAuthn.Net@1.3.3
 - pkg:nuget/WebAuthn.Net@1.3.4
+- pkg:nuget/WebAuthn.Net@2.0.0
+- pkg:nuget/WebAuthn.Net@2.1.0
+- pkg:nuget/WebAuthn.Net@3.0.0

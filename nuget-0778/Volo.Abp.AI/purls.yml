@@ -2,3 +2,8 @@
 - pkg:nuget/Volo.Abp.AI@10.1.1
 - pkg:nuget/Volo.Abp.AI@10.2.0
 - pkg:nuget/Volo.Abp.AI@10.3.0-rc.1
+- pkg:nuget/Volo.Abp.AI@10.5.0
+- pkg:nuget/Volo.Abp.AI@10.5.0-rc.1
+- pkg:nuget/Volo.Abp.AI@10.6.3
+- pkg:nuget/Volo.Abp.AI@10.7.1
+- pkg:nuget/Volo.Abp.AI@11.0.0-rc.1
