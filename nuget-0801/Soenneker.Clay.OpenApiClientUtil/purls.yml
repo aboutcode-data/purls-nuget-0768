@@ -6,6 +6,8 @@
 - pkg:nuget/Soenneker.Clay.OpenApiClientUtil@11.0.137
 - pkg:nuget/Soenneker.Clay.OpenApiClientUtil@11.0.141
 - pkg:nuget/Soenneker.Clay.OpenApiClientUtil@11.0.147
+- pkg:nuget/Soenneker.Clay.OpenApiClientUtil@11.0.153
+- pkg:nuget/Soenneker.Clay.OpenApiClientUtil@11.0.154
 - pkg:nuget/Soenneker.Clay.OpenApiClientUtil@4.0.20
 - pkg:nuget/Soenneker.Clay.OpenApiClientUtil@4.0.30
 - pkg:nuget/Soenneker.Clay.OpenApiClientUtil@4.0.39
