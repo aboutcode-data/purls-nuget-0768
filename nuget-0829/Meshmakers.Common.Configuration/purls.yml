@@ -113,3 +113,6 @@
 - pkg:nuget/Meshmakers.Common.Configuration@4.1.7
 - pkg:nuget/Meshmakers.Common.Configuration@4.1.8
 - pkg:nuget/Meshmakers.Common.Configuration@4.1.9
+- pkg:nuget/Meshmakers.Common.Configuration@4.3.0
+- pkg:nuget/Meshmakers.Common.Configuration@4.3.1
+- pkg:nuget/Meshmakers.Common.Configuration@4.4.0
