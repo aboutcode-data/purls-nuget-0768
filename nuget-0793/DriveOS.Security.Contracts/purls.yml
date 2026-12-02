@@ -8,3 +8,4 @@
 - pkg:nuget/DriveOS.Security.Contracts@3.7.5
 - pkg:nuget/DriveOS.Security.Contracts@4.0.5
 - pkg:nuget/DriveOS.Security.Contracts@7.0.0
+- pkg:nuget/DriveOS.Security.Contracts@7.0.6

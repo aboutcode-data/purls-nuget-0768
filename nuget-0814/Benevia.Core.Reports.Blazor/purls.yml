@@ -98,6 +98,8 @@
 - pkg:nuget/Benevia.Core.Reports.Blazor@0.10.5-ci.792
 - pkg:nuget/Benevia.Core.Reports.Blazor@0.10.5-ci.794
 - pkg:nuget/Benevia.Core.Reports.Blazor@0.10.5-ci.797
+- pkg:nuget/Benevia.Core.Reports.Blazor@0.10.5-ci.798
+- pkg:nuget/Benevia.Core.Reports.Blazor@0.10.5-ci.801
 - pkg:nuget/Benevia.Core.Reports.Blazor@0.9.17-ci.115
 - pkg:nuget/Benevia.Core.Reports.Blazor@0.9.17-ci.119
 - pkg:nuget/Benevia.Core.Reports.Blazor@0.9.17-ci.123
