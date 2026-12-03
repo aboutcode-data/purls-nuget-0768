@@ -136,7 +136,11 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.42.1-alpha.69
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4457.0
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.1080
+- pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.1144
+- pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.1160
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.120
+- pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.1221
+- pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.1238
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.133
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.216
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.4522.0-alpha.356
