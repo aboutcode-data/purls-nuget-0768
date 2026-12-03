@@ -37,6 +37,7 @@
 - pkg:nuget/Analogy.LogViewer.WindowsEventLogs@1.6.3
 - pkg:nuget/Analogy.LogViewer.WindowsEventLogs@1.7.0
 - pkg:nuget/Analogy.LogViewer.WindowsEventLogs@1.7.1
+- pkg:nuget/Analogy.LogViewer.WindowsEventLogs@10.0.0
 - pkg:nuget/Analogy.LogViewer.WindowsEventLogs@2.0.0
 - pkg:nuget/Analogy.LogViewer.WindowsEventLogs@2.1.0
 - pkg:nuget/Analogy.LogViewer.WindowsEventLogs@2.1.1
