@@ -32,3 +32,6 @@
 - pkg:nuget/Dapr.Common@1.17.7
 - pkg:nuget/Dapr.Common@1.18.0-rc.4
 - pkg:nuget/Dapr.Common@1.18.4
+- pkg:nuget/Dapr.Common@1.19.0-rc.1
+- pkg:nuget/Dapr.Common@1.19.0-rc.4
+- pkg:nuget/Dapr.Common@1.19.1
