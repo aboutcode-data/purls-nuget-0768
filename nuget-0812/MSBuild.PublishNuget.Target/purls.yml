@@ -40,3 +40,4 @@
 - pkg:nuget/MSBuild.PublishNuget.Target@5.0.92
 - pkg:nuget/MSBuild.PublishNuget.Target@5.0.95
 - pkg:nuget/MSBuild.PublishNuget.Target@5.0.98
+- pkg:nuget/MSBuild.PublishNuget.Target@5.1.3
