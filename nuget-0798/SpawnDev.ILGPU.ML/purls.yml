@@ -17,4 +17,6 @@
 - pkg:nuget/SpawnDev.ILGPU.ML@5.8.32
 - pkg:nuget/SpawnDev.ILGPU.ML@5.8.35
 - pkg:nuget/SpawnDev.ILGPU.ML@5.8.43
+- pkg:nuget/SpawnDev.ILGPU.ML@5.8.49
+- pkg:nuget/SpawnDev.ILGPU.ML@5.8.54
 - pkg:nuget/SpawnDev.ILGPU.ML@5.8.8
