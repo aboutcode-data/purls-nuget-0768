@@ -8,3 +8,8 @@
 - pkg:nuget/Hexalith.Tenants.Contracts@3.9.0
 - pkg:nuget/Hexalith.Tenants.Contracts@4.0.0
 - pkg:nuget/Hexalith.Tenants.Contracts@5.1.0
+- pkg:nuget/Hexalith.Tenants.Contracts@5.10.1
+- pkg:nuget/Hexalith.Tenants.Contracts@7.0.7
+- pkg:nuget/Hexalith.Tenants.Contracts@8.0.0
+- pkg:nuget/Hexalith.Tenants.Contracts@8.0.2
+- pkg:nuget/Hexalith.Tenants.Contracts@8.1.1
