@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.Hashing.Argon2@11.0.913
 - pkg:nuget/Soenneker.Hashing.Argon2@11.0.917
 - pkg:nuget/Soenneker.Hashing.Argon2@11.0.920
+- pkg:nuget/Soenneker.Hashing.Argon2@11.0.926
 - pkg:nuget/Soenneker.Hashing.Argon2@3.0.1
 - pkg:nuget/Soenneker.Hashing.Argon2@3.0.100
 - pkg:nuget/Soenneker.Hashing.Argon2@3.0.101
