@@ -10,6 +10,7 @@
 - pkg:nuget/Lexicom.Validation@10.0.41
 - pkg:nuget/Lexicom.Validation@10.0.53
 - pkg:nuget/Lexicom.Validation@10.0.54
+- pkg:nuget/Lexicom.Validation@11.0.4
 - pkg:nuget/Lexicom.Validation@6.0.10
 - pkg:nuget/Lexicom.Validation@6.0.11
 - pkg:nuget/Lexicom.Validation@6.0.12
