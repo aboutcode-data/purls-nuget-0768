@@ -2,6 +2,9 @@
 - pkg:nuget/Soenneker.Tests.Benchmark@11.0.238
 - pkg:nuget/Soenneker.Tests.Benchmark@11.0.242
 - pkg:nuget/Soenneker.Tests.Benchmark@11.0.248
+- pkg:nuget/Soenneker.Tests.Benchmark@11.0.254
+- pkg:nuget/Soenneker.Tests.Benchmark@11.0.265
+- pkg:nuget/Soenneker.Tests.Benchmark@11.0.267
 - pkg:nuget/Soenneker.Tests.Benchmark@3.0.1
 - pkg:nuget/Soenneker.Tests.Benchmark@3.0.10
 - pkg:nuget/Soenneker.Tests.Benchmark@3.0.11
