@@ -52,3 +52,5 @@
 - pkg:nuget/Bt.Ems.Lib.PipelineConfig@1.0.66
 - pkg:nuget/Bt.Ems.Lib.PipelineConfig@1.0.67
 - pkg:nuget/Bt.Ems.Lib.PipelineConfig@1.0.72
+- pkg:nuget/Bt.Ems.Lib.PipelineConfig@1.0.96
+- pkg:nuget/Bt.Ems.Lib.PipelineConfig@1.1.4
