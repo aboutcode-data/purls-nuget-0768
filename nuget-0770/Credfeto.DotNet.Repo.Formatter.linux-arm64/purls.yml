@@ -219,6 +219,9 @@
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.41.4516-update-credfeto
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.41.4518-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.42.4526-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.43.4527-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.43.4533-cancellation-ca
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.44.4541-glob-generated
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.6.3373-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.6.3376-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-arm64@1.5.6.3377
