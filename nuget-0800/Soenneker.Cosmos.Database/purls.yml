@@ -251,6 +251,10 @@
 - pkg:nuget/Soenneker.Cosmos.Database@11.0.2802
 - pkg:nuget/Soenneker.Cosmos.Database@11.0.2803
 - pkg:nuget/Soenneker.Cosmos.Database@11.0.2807
+- pkg:nuget/Soenneker.Cosmos.Database@11.0.2828
+- pkg:nuget/Soenneker.Cosmos.Database@11.0.2831
+- pkg:nuget/Soenneker.Cosmos.Database@11.0.2832
+- pkg:nuget/Soenneker.Cosmos.Database@11.0.2834
 - pkg:nuget/Soenneker.Cosmos.Database@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Database@2.0.2
 - pkg:nuget/Soenneker.Cosmos.Database@2.0.245
