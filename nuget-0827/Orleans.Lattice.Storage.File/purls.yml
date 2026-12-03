@@ -1,0 +1,2 @@
+- pkg:nuget/Orleans.Lattice.Storage.File@10.0.0
+- pkg:nuget/Orleans.Lattice.Storage.File@9.9.0
