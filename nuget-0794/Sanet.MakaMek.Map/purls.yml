@@ -67,3 +67,7 @@
 - pkg:nuget/Sanet.MakaMek.Map@0.67.40-preview
 - pkg:nuget/Sanet.MakaMek.Map@0.67.41-preview
 - pkg:nuget/Sanet.MakaMek.Map@0.67.6-preview
+- pkg:nuget/Sanet.MakaMek.Map@0.68.12-preview
+- pkg:nuget/Sanet.MakaMek.Map@0.68.13-preview
+- pkg:nuget/Sanet.MakaMek.Map@0.68.7-preview
+- pkg:nuget/Sanet.MakaMek.Map@0.68.9-preview
