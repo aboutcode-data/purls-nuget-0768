@@ -30,6 +30,7 @@
 - pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.17
 - pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.173
 - pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.177
+- pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.179
 - pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.18
 - pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.19
 - pkg:nuget/Indigina.Dcm.Deliverer.Client@1.0.2
