@@ -13,3 +13,6 @@
 - pkg:nuget/KeyedSemaphores@4.0.0
 - pkg:nuget/KeyedSemaphores@4.1.0
 - pkg:nuget/KeyedSemaphores@5.0.0
+- pkg:nuget/KeyedSemaphores@6.2.0
+- pkg:nuget/KeyedSemaphores@6.2.1
+- pkg:nuget/KeyedSemaphores@7.0.0
