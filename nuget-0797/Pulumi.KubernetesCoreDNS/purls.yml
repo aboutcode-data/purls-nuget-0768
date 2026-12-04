@@ -164,3 +164,5 @@
 - pkg:nuget/Pulumi.KubernetesCoreDNS@0.3.0-alpha.1795501616
 - pkg:nuget/Pulumi.KubernetesCoreDNS@0.3.0-alpha.1795674470
 - pkg:nuget/Pulumi.KubernetesCoreDNS@0.3.0-alpha.1796264745
+- pkg:nuget/Pulumi.KubernetesCoreDNS@0.3.0-alpha.1796303224
+- pkg:nuget/Pulumi.KubernetesCoreDNS@0.3.0-alpha.1796303470
