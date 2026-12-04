@@ -62,6 +62,7 @@
 - pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.16.30
 - pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.16.31
 - pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.16.35
+- pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.16.41
 - pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.2.21
 - pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.2.23
 - pkg:nuget/ShiftSoftware.ADP.SyncAgent@1.6.4
