@@ -338,6 +338,7 @@
 - pkg:nuget/Nexlib.Net@7.26.11.2
 - pkg:nuget/Nexlib.Net@7.26.11.4
 - pkg:nuget/Nexlib.Net@7.26.11.7
+- pkg:nuget/Nexlib.Net@7.26.12.2
 - pkg:nuget/Nexlib.Net@7.26.3.10
 - pkg:nuget/Nexlib.Net@7.26.3.11
 - pkg:nuget/Nexlib.Net@7.26.3.24
