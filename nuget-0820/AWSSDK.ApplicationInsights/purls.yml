@@ -1123,3 +1123,4 @@
 - pkg:nuget/AWSSDK.ApplicationInsights@4.0.3
 - pkg:nuget/AWSSDK.ApplicationInsights@4.0.3.4
 - pkg:nuget/AWSSDK.ApplicationInsights@4.1.0
+- pkg:nuget/AWSSDK.ApplicationInsights@4.1.1
