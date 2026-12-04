@@ -9,3 +9,4 @@
 - pkg:nuget/Invex.Atom.Tool@5.1.0-beta.feature-cld-atom-monorepo-phase-2.33
 - pkg:nuget/Invex.Atom.Tool@5.1.0-rc.2
 - pkg:nuget/Invex.Atom.Tool@5.4.0-rc.5
+- pkg:nuget/Invex.Atom.Tool@6.1.0-rc.2
