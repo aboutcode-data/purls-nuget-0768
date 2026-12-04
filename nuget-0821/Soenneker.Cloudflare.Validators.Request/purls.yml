@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request@11.0.484
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request@11.0.488
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request@11.0.497
+- pkg:nuget/Soenneker.Cloudflare.Validators.Request@11.0.499
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request@3.0.11
