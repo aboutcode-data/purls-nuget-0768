@@ -145,3 +145,5 @@
 - pkg:nuget/LuciferCore@6.20.0
 - pkg:nuget/LuciferCore@6.22.0
 - pkg:nuget/LuciferCore@6.8.0
+- pkg:nuget/LuciferCore@7.0.0
+- pkg:nuget/LuciferCore@7.1.0
