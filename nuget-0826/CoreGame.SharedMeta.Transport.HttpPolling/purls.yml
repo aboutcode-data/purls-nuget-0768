@@ -9,3 +9,4 @@
 - pkg:nuget/CoreGame.SharedMeta.Transport.HttpPolling@0.42.0
 - pkg:nuget/CoreGame.SharedMeta.Transport.HttpPolling@0.47.0
 - pkg:nuget/CoreGame.SharedMeta.Transport.HttpPolling@0.5.1
+- pkg:nuget/CoreGame.SharedMeta.Transport.HttpPolling@0.50.1
