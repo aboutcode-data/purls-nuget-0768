@@ -12,3 +12,4 @@
 - pkg:nuget/Themia.Audit.SqlServer@0.66.0
 - pkg:nuget/Themia.Audit.SqlServer@0.67.0
 - pkg:nuget/Themia.Audit.SqlServer@0.67.2
+- pkg:nuget/Themia.Audit.SqlServer@0.73.3
