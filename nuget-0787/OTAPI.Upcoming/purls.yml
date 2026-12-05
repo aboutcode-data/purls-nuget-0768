@@ -69,3 +69,4 @@
 - pkg:nuget/OTAPI.Upcoming@3.2.4%2B19de186fd9de32c1eefaafa52032d094c7129c39
 - pkg:nuget/OTAPI.Upcoming@3.2.5%2B330f6ce33deaf2cc38385ebd1653ecd47edaf641
 - pkg:nuget/OTAPI.Upcoming@3.2.6%2B9348ecf600322b8492d16a48bf9b1fd6eb7619a3
+- pkg:nuget/OTAPI.Upcoming@3.3.17%2B4e14a9b70aa9b416f640ecb376cc1d73bd758775
