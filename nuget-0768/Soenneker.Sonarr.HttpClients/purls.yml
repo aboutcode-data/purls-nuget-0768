@@ -3,6 +3,8 @@
 - pkg:nuget/Soenneker.Sonarr.HttpClients@11.0.170
 - pkg:nuget/Soenneker.Sonarr.HttpClients@11.0.173
 - pkg:nuget/Soenneker.Sonarr.HttpClients@11.0.175
+- pkg:nuget/Soenneker.Sonarr.HttpClients@11.0.204
+- pkg:nuget/Soenneker.Sonarr.HttpClients@11.0.210
 - pkg:nuget/Soenneker.Sonarr.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Sonarr.HttpClients@4.0.109
 - pkg:nuget/Soenneker.Sonarr.HttpClients@4.0.124
