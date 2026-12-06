@@ -1,4 +1,6 @@
 - pkg:nuget/JorgeCostaMacia.Quartz.Serilog@10.3.1
+- pkg:nuget/JorgeCostaMacia.Quartz.Serilog@10.5.2-dev.11
+- pkg:nuget/JorgeCostaMacia.Quartz.Serilog@10.6.0
 - pkg:nuget/JorgeCostaMacia.Quartz.Serilog@4.2.0
 - pkg:nuget/JorgeCostaMacia.Quartz.Serilog@5.0.0
 - pkg:nuget/JorgeCostaMacia.Quartz.Serilog@7.2.1
