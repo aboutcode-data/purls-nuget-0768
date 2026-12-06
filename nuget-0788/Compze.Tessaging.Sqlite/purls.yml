@@ -2,6 +2,7 @@
 - pkg:nuget/Compze.Tessaging.Sqlite@0.10.12-alpha
 - pkg:nuget/Compze.Tessaging.Sqlite@0.10.13-alpha
 - pkg:nuget/Compze.Tessaging.Sqlite@0.10.15-alpha
+- pkg:nuget/Compze.Tessaging.Sqlite@0.10.22-alpha
 - pkg:nuget/Compze.Tessaging.Sqlite@0.10.9-alpha
 - pkg:nuget/Compze.Tessaging.Sqlite@0.7.2-alpha
 - pkg:nuget/Compze.Tessaging.Sqlite@0.9.0-alpha
