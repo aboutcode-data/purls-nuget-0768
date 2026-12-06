@@ -1,0 +1,11 @@
+- pkg:nuget/LuciferCore.Platforms@1.0.0
+- pkg:nuget/LuciferCore.Platforms@1.0.1-debug
+- pkg:nuget/LuciferCore.Platforms@1.0.2-debug
+- pkg:nuget/LuciferCore.Platforms@1.0.3-debug
+- pkg:nuget/LuciferCore.Platforms@1.8.0
+- pkg:nuget/LuciferCore.Platforms@2.15.0
+- pkg:nuget/LuciferCore.Platforms@2.19.0
+- pkg:nuget/LuciferCore.Platforms@2.4.0
+- pkg:nuget/LuciferCore.Platforms@3.0.0
+- pkg:nuget/LuciferCore.Platforms@3.1.0
+- pkg:nuget/LuciferCore.Platforms@3.3.0
