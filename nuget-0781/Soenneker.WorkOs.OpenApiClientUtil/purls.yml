@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@11.0.312
 - pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@11.0.314
 - pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@11.0.317
+- pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@11.0.321
+- pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@11.0.328
 - pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@4.0.11
 - pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@4.0.117
 - pkg:nuget/Soenneker.WorkOs.OpenApiClientUtil@4.0.133
