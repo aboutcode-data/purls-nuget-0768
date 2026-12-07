@@ -2,3 +2,4 @@
 - pkg:nuget/Fleans.ExternalTasks.Sdk@0.14.0
 - pkg:nuget/Fleans.ExternalTasks.Sdk@0.15.0
 - pkg:nuget/Fleans.ExternalTasks.Sdk@1.0.0-beta
+- pkg:nuget/Fleans.ExternalTasks.Sdk@1.0.1-beta

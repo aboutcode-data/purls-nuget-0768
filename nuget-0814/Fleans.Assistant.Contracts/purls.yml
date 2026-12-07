@@ -2,3 +2,4 @@
 - pkg:nuget/Fleans.Assistant.Contracts@0.14.0
 - pkg:nuget/Fleans.Assistant.Contracts@0.15.0
 - pkg:nuget/Fleans.Assistant.Contracts@1.0.0-beta
+- pkg:nuget/Fleans.Assistant.Contracts@1.0.1-beta
