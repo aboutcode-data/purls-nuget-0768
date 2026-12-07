@@ -15,3 +15,5 @@
 - pkg:nuget/CodeDesignPlus.Net.Hangfire@1.0.0-beta.14025
 - pkg:nuget/CodeDesignPlus.Net.Hangfire@1.0.0-beta.14088
 - pkg:nuget/CodeDesignPlus.Net.Hangfire@1.0.0-rc.7140
+- pkg:nuget/CodeDesignPlus.Net.Hangfire@10.0.0-beta.128
+- pkg:nuget/CodeDesignPlus.Net.Hangfire@10.0.0-beta.86
