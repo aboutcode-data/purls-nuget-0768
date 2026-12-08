@@ -31,6 +31,7 @@
 - pkg:nuget/VirtoCommerce.CustomerModule.Core@3.1029.1
 - pkg:nuget/VirtoCommerce.CustomerModule.Core@3.1031.0
 - pkg:nuget/VirtoCommerce.CustomerModule.Core@3.1034.0
+- pkg:nuget/VirtoCommerce.CustomerModule.Core@3.1037.0
 - pkg:nuget/VirtoCommerce.CustomerModule.Core@3.11.0
 - pkg:nuget/VirtoCommerce.CustomerModule.Core@3.11.0-alpha.515
 - pkg:nuget/VirtoCommerce.CustomerModule.Core@3.11.0-alpha.516
