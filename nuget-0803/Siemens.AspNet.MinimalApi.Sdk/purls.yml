@@ -167,5 +167,8 @@
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.15%2B4
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.19%2B2
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.2%2B1
+- pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.20%2B9
+- pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.22%2B3
+- pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.23%2B1
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.5%2B1
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk@7.8.8%2B6
