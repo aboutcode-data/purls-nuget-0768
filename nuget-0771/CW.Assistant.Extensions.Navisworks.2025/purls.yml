@@ -316,10 +316,12 @@
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.12.0-alpha.76.67815
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.12.0-alpha.83.67846
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.12.0-beta.193.68388
+- pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.12.0-beta.236.68588
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1269.56.68579
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1630.159.68488
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1648.29.68455
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1662.16.68421
+- pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1675.10.68592
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1722.20.68456
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1729.13.68440
 - pkg:nuget/CW.Assistant.Extensions.Navisworks.2025@26.13.0-PullRequest1730.13.68439
