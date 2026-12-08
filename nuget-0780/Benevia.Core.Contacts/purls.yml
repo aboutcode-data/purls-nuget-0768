@@ -109,6 +109,9 @@
 - pkg:nuget/Benevia.Core.Contacts@0.10.5-ci.816
 - pkg:nuget/Benevia.Core.Contacts@0.10.5-ci.817
 - pkg:nuget/Benevia.Core.Contacts@0.10.5-ci.825
+- pkg:nuget/Benevia.Core.Contacts@0.10.5-ci.828
+- pkg:nuget/Benevia.Core.Contacts@0.10.5-ci.830
+- pkg:nuget/Benevia.Core.Contacts@0.10.5-ci.832
 - pkg:nuget/Benevia.Core.Contacts@0.8.1
 - pkg:nuget/Benevia.Core.Contacts@0.8.1-ci.12
 - pkg:nuget/Benevia.Core.Contacts@0.8.3
