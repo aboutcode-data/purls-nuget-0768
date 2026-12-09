@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.Extensions.HttpContent@11.0.1046
 - pkg:nuget/Soenneker.Extensions.HttpContent@11.0.1051
 - pkg:nuget/Soenneker.Extensions.HttpContent@11.0.1057
+- pkg:nuget/Soenneker.Extensions.HttpContent@11.0.1065
 - pkg:nuget/Soenneker.Extensions.HttpContent@2.1.1
 - pkg:nuget/Soenneker.Extensions.HttpContent@2.1.10
 - pkg:nuget/Soenneker.Extensions.HttpContent@2.1.100
