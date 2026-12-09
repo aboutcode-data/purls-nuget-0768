@@ -1211,6 +1211,7 @@
 - pkg:nuget/Hopex.ApplicationServer.Tool@62.21.64.5
 - pkg:nuget/Hopex.ApplicationServer.Tool@62.22.0.171
 - pkg:nuget/Hopex.ApplicationServer.Tool@62.22.65.1
+- pkg:nuget/Hopex.ApplicationServer.Tool@62.22.65.9
 - pkg:nuget/Hopex.ApplicationServer.Tool@62.22.66.5
 - pkg:nuget/Hopex.ApplicationServer.Tool@62.22.66.8
 - pkg:nuget/Hopex.ApplicationServer.Tool@62.22.67.2
