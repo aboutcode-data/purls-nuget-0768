@@ -965,6 +965,7 @@
 - pkg:nuget/Uno.Templates@6.7.0-dev.99
 - pkg:nuget/Uno.Templates@6.7.18
 - pkg:nuget/Uno.Templates@6.7.49
+- pkg:nuget/Uno.Templates@6.7.59
 - pkg:nuget/Uno.Templates@6.8.0-dev.10
 - pkg:nuget/Uno.Templates@6.8.0-dev.101
 - pkg:nuget/Uno.Templates@6.8.0-dev.103
