@@ -165,6 +165,8 @@
 - pkg:nuget/Sailfish.Analyzers@4.0.192
 - pkg:nuget/Sailfish.Analyzers@4.0.204
 - pkg:nuget/Sailfish.Analyzers@4.0.212
+- pkg:nuget/Sailfish.Analyzers@4.0.241
+- pkg:nuget/Sailfish.Analyzers@4.0.242
 - pkg:nuget/Sailfish.Analyzers@4.0.25
 - pkg:nuget/Sailfish.Analyzers@4.0.97
 - pkg:nuget/Sailfish.Analyzers@4.0.99
