@@ -112,6 +112,7 @@
 - pkg:nuget/Benevia.Core.CommonEntities@0.10.5-ci.850
 - pkg:nuget/Benevia.Core.CommonEntities@0.10.5-ci.851
 - pkg:nuget/Benevia.Core.CommonEntities@0.10.5-ci.852
+- pkg:nuget/Benevia.Core.CommonEntities@0.10.5-ci.856
 - pkg:nuget/Benevia.Core.CommonEntities@0.9.17-ci.115
 - pkg:nuget/Benevia.Core.CommonEntities@0.9.17-ci.123
 - pkg:nuget/Benevia.Core.CommonEntities@0.9.17-ci.131
