@@ -1112,3 +1112,4 @@
 - pkg:nuget/AWSSDK.EventBridge@4.0.5.22
 - pkg:nuget/AWSSDK.EventBridge@4.0.5.23
 - pkg:nuget/AWSSDK.EventBridge@4.0.6.5
+- pkg:nuget/AWSSDK.EventBridge@4.1.0.5
