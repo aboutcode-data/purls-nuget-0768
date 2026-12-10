@@ -17,6 +17,7 @@
 - pkg:nuget/Enigmatry.Entry.MediatR@10.2.3
 - pkg:nuget/Enigmatry.Entry.MediatR@10.3.0
 - pkg:nuget/Enigmatry.Entry.MediatR@10.5.1
+- pkg:nuget/Enigmatry.Entry.MediatR@10.7.0
 - pkg:nuget/Enigmatry.Entry.MediatR@2.0.0
 - pkg:nuget/Enigmatry.Entry.MediatR@2.0.0-preview
 - pkg:nuget/Enigmatry.Entry.MediatR@2.0.0-preview.1
