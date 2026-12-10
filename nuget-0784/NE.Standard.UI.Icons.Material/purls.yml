@@ -13,6 +13,8 @@
 - pkg:nuget/NE.Standard.UI.Icons.Material@2.14.0
 - pkg:nuget/NE.Standard.UI.Icons.Material@2.15.2
 - pkg:nuget/NE.Standard.UI.Icons.Material@2.16.0
+- pkg:nuget/NE.Standard.UI.Icons.Material@2.17.3
+- pkg:nuget/NE.Standard.UI.Icons.Material@2.18.0
 - pkg:nuget/NE.Standard.UI.Icons.Material@2.2.0
 - pkg:nuget/NE.Standard.UI.Icons.Material@2.2.1
 - pkg:nuget/NE.Standard.UI.Icons.Material@2.3.0
