@@ -19,3 +19,5 @@
 - pkg:nuget/Qase.XUnit.Reporter@1.1.26
 - pkg:nuget/Qase.XUnit.Reporter@2.0.0
 - pkg:nuget/Qase.XUnit.Reporter@2.1.0
+- pkg:nuget/Qase.XUnit.Reporter@2.3.0
+- pkg:nuget/Qase.XUnit.Reporter@2.5.0
