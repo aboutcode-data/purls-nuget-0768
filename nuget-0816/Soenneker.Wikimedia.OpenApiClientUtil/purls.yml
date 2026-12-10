@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@11.0.221
 - pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@11.0.225
 - pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@11.0.239
+- pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@11.0.240
+- pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@11.0.244
 - pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Wikimedia.OpenApiClientUtil@4.0.107

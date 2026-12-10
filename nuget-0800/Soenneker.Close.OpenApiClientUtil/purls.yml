@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Close.OpenApiClientUtil@11.0.209
 - pkg:nuget/Soenneker.Close.OpenApiClientUtil@11.0.211
 - pkg:nuget/Soenneker.Close.OpenApiClientUtil@11.0.213
+- pkg:nuget/Soenneker.Close.OpenApiClientUtil@11.0.218
+- pkg:nuget/Soenneker.Close.OpenApiClientUtil@11.0.220
+- pkg:nuget/Soenneker.Close.OpenApiClientUtil@11.0.223
 - pkg:nuget/Soenneker.Close.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Close.OpenApiClientUtil@4.0.126
 - pkg:nuget/Soenneker.Close.OpenApiClientUtil@4.0.127
