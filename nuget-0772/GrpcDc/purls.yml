@@ -6,3 +6,4 @@
 - pkg:nuget/GrpcDc@0.47.0
 - pkg:nuget/GrpcDc@0.48.0
 - pkg:nuget/GrpcDc@0.50.0
+- pkg:nuget/GrpcDc@0.52.0
