@@ -296,6 +296,13 @@
 - pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.48.4624-glob-generated
 - pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.48.4637-pull-419-merge
 - pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.50.4668-fixed-newline-g
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.50.4673-main
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.50.4674-consoleappframe
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.50.4686-dependabot-npm
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.51.4691-consoleappframe
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.51.4711-main
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.51.4712-source-missing
+- pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.51.4713-consoleappframe
 - pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.6.3373-main
 - pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.6.3376-main
 - pkg:nuget/Credfeto.DotNet.Repo.Tools.Cmd.linux-x64@1.5.6.3377
