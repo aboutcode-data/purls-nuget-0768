@@ -30,6 +30,8 @@
 - pkg:nuget/xStatic.Ftp@16.0.0-alpha2
 - pkg:nuget/xStatic.Ftp@17.0.0-beta5
 - pkg:nuget/xStatic.Ftp@17.2.1
+- pkg:nuget/xStatic.Ftp@17.5.1
+- pkg:nuget/xStatic.Ftp@19.0.0
 - pkg:nuget/xStatic.Ftp@2.0.1-alpha
 - pkg:nuget/xStatic.Ftp@2.0.3-beta
 - pkg:nuget/xStatic.Ftp@3.0.0
