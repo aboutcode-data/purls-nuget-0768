@@ -19,6 +19,9 @@
 - pkg:nuget/Soenneker.Blazor.TomSelect@11.0.5033
 - pkg:nuget/Soenneker.Blazor.TomSelect@11.0.5044
 - pkg:nuget/Soenneker.Blazor.TomSelect@11.0.5048
+- pkg:nuget/Soenneker.Blazor.TomSelect@11.0.5058
+- pkg:nuget/Soenneker.Blazor.TomSelect@11.0.5064
+- pkg:nuget/Soenneker.Blazor.TomSelect@11.0.5065
 - pkg:nuget/Soenneker.Blazor.TomSelect@2.1.10
 - pkg:nuget/Soenneker.Blazor.TomSelect@2.1.100
 - pkg:nuget/Soenneker.Blazor.TomSelect@2.1.1000
