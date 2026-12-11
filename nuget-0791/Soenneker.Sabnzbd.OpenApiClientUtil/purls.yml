@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@11.0.129
 - pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@11.0.133
 - pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@11.0.139
+- pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@11.0.150
 - pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@11.0.98
 - pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@4.0.16
 - pkg:nuget/Soenneker.Sabnzbd.OpenApiClientUtil@4.0.21

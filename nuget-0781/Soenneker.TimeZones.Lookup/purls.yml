@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.TimeZones.Lookup@11.0.207
 - pkg:nuget/Soenneker.TimeZones.Lookup@11.0.232
 - pkg:nuget/Soenneker.TimeZones.Lookup@11.0.235
+- pkg:nuget/Soenneker.TimeZones.Lookup@11.0.245
+- pkg:nuget/Soenneker.TimeZones.Lookup@11.0.253
 - pkg:nuget/Soenneker.TimeZones.Lookup@4.0.114
 - pkg:nuget/Soenneker.TimeZones.Lookup@4.0.121
 - pkg:nuget/Soenneker.TimeZones.Lookup@4.0.124
