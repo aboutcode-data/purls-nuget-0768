@@ -555,6 +555,7 @@
 - pkg:nuget/Meziantou.Analyzer@3.0.334
 - pkg:nuget/Meziantou.Analyzer@3.0.34
 - pkg:nuget/Meziantou.Analyzer@3.0.344
+- pkg:nuget/Meziantou.Analyzer@3.0.348
 - pkg:nuget/Meziantou.Analyzer@3.0.35
 - pkg:nuget/Meziantou.Analyzer@3.0.36
 - pkg:nuget/Meziantou.Analyzer@3.0.37
