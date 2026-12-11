@@ -73,4 +73,7 @@
 - pkg:nuget/CKli@0.6.0
 - pkg:nuget/CKli@0.61.0
 - pkg:nuget/CKli@0.62.1
+- pkg:nuget/CKli@0.65.0
+- pkg:nuget/CKli@0.66.0
+- pkg:nuget/CKli@0.67.0
 - pkg:nuget/CKli@0.7.0
