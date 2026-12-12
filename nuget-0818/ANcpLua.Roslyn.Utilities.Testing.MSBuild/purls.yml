@@ -1,1 +1,2 @@
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.MSBuild@3.0.1
+- pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.MSBuild@5.2.10
