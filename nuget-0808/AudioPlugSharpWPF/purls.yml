@@ -27,3 +27,4 @@
 - pkg:nuget/AudioPlugSharpWPF@0.7.6
 - pkg:nuget/AudioPlugSharpWPF@0.7.8
 - pkg:nuget/AudioPlugSharpWPF@0.7.9
+- pkg:nuget/AudioPlugSharpWPF@0.8.1-preview.1
