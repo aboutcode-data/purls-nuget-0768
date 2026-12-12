@@ -586,4 +586,5 @@
 - pkg:nuget/Clmi.Api.Sdk@5.0.38
 - pkg:nuget/Clmi.Api.Sdk@5.0.45
 - pkg:nuget/Clmi.Api.Sdk@5.0.54
+- pkg:nuget/Clmi.Api.Sdk@5.0.74
 - pkg:nuget/Clmi.Api.Sdk@5.0.8
