@@ -10,6 +10,8 @@
 - pkg:nuget/Soenneker.Plaid.HttpClients@11.0.199
 - pkg:nuget/Soenneker.Plaid.HttpClients@11.0.203
 - pkg:nuget/Soenneker.Plaid.HttpClients@11.0.207
+- pkg:nuget/Soenneker.Plaid.HttpClients@11.0.213
+- pkg:nuget/Soenneker.Plaid.HttpClients@11.0.214
 - pkg:nuget/Soenneker.Plaid.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Plaid.HttpClients@4.0.103
 - pkg:nuget/Soenneker.Plaid.HttpClients@4.0.108
