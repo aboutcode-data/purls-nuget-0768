@@ -482,6 +482,7 @@
 - pkg:nuget/Zafiro.Avalonia@52.0.4
 - pkg:nuget/Zafiro.Avalonia@53.4.0
 - pkg:nuget/Zafiro.Avalonia@53.4.1
+- pkg:nuget/Zafiro.Avalonia@54.0.0
 - pkg:nuget/Zafiro.Avalonia@6.0.0
 - pkg:nuget/Zafiro.Avalonia@6.1.0
 - pkg:nuget/Zafiro.Avalonia@7.0.0
