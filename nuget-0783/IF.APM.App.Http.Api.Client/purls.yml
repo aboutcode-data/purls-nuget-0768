@@ -154,3 +154,5 @@
 - pkg:nuget/IF.APM.App.Http.Api.Client@3.9.5
 - pkg:nuget/IF.APM.App.Http.Api.Client@3.93.0
 - pkg:nuget/IF.APM.App.Http.Api.Client@3.96.0
+- pkg:nuget/IF.APM.App.Http.Api.Client@4.0.30
+- pkg:nuget/IF.APM.App.Http.Api.Client@4.0.31
