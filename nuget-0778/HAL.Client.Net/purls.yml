@@ -18,6 +18,7 @@
 - pkg:nuget/HAL.Client.Net@10.2.1
 - pkg:nuget/HAL.Client.Net@11.0.0
 - pkg:nuget/HAL.Client.Net@11.0.3
+- pkg:nuget/HAL.Client.Net@12.0.2
 - pkg:nuget/HAL.Client.Net@2.0.0
 - pkg:nuget/HAL.Client.Net@3.0.0
 - pkg:nuget/HAL.Client.Net@3.1.0
