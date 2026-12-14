@@ -5,6 +5,10 @@
 - pkg:nuget/Chargehand@0.19.17
 - pkg:nuget/Chargehand@0.19.28
 - pkg:nuget/Chargehand@0.19.31
+- pkg:nuget/Chargehand@0.19.43
+- pkg:nuget/Chargehand@0.19.44
+- pkg:nuget/Chargehand@0.19.46
+- pkg:nuget/Chargehand@0.19.50
 - pkg:nuget/Chargehand@0.19.8
 - pkg:nuget/Chargehand@0.4.1
 - pkg:nuget/Chargehand@0.8.0
