@@ -1088,6 +1088,12 @@
 - pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.175.2771-pull-140-merge
 - pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.175.2775
 - pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2776-main
+- pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2785-main
+- pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2786-main
+- pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2793-main
+- pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2794-main
+- pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2797-main
+- pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.176.2798-main
 - pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.28.714
 - pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.29.715-main
 - pkg:nuget/Credfeto.Enumeration.Source.Generation@1.2.29.716
