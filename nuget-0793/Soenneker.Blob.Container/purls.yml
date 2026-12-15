@@ -158,6 +158,8 @@
 - pkg:nuget/Soenneker.Blob.Container@11.0.3109
 - pkg:nuget/Soenneker.Blob.Container@11.0.3116
 - pkg:nuget/Soenneker.Blob.Container@11.0.3118
+- pkg:nuget/Soenneker.Blob.Container@11.0.3120
+- pkg:nuget/Soenneker.Blob.Container@11.0.3124
 - pkg:nuget/Soenneker.Blob.Container@2.0.1
 - pkg:nuget/Soenneker.Blob.Container@2.0.146
 - pkg:nuget/Soenneker.Blob.Container@2.0.147
