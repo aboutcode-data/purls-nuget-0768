@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Blazor.WebWorkers@11.0.293
 - pkg:nuget/Soenneker.Blazor.WebWorkers@11.0.295
 - pkg:nuget/Soenneker.Blazor.WebWorkers@11.0.298
+- pkg:nuget/Soenneker.Blazor.WebWorkers@11.0.307
 - pkg:nuget/Soenneker.Blazor.WebWorkers@4.0.1
 - pkg:nuget/Soenneker.Blazor.WebWorkers@4.0.111
 - pkg:nuget/Soenneker.Blazor.WebWorkers@4.0.125
