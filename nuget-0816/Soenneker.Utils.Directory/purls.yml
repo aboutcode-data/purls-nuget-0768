@@ -80,6 +80,9 @@
 - pkg:nuget/Soenneker.Utils.Directory@11.0.1004
 - pkg:nuget/Soenneker.Utils.Directory@11.0.1005
 - pkg:nuget/Soenneker.Utils.Directory@11.0.1011
+- pkg:nuget/Soenneker.Utils.Directory@11.0.1016
+- pkg:nuget/Soenneker.Utils.Directory@11.0.1017
+- pkg:nuget/Soenneker.Utils.Directory@11.0.1019
 - pkg:nuget/Soenneker.Utils.Directory@11.0.972
 - pkg:nuget/Soenneker.Utils.Directory@11.0.976
 - pkg:nuget/Soenneker.Utils.Directory@11.0.987
