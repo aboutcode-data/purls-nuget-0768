@@ -34,6 +34,8 @@
 - pkg:nuget/SageFs@0.5.66
 - pkg:nuget/SageFs@0.5.684
 - pkg:nuget/SageFs@0.5.690
+- pkg:nuget/SageFs@0.6.1025
+- pkg:nuget/SageFs@0.6.1026
 - pkg:nuget/SageFs@0.6.145
 - pkg:nuget/SageFs@0.6.175
 - pkg:nuget/SageFs@0.6.234
