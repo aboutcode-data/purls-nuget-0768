@@ -1,3 +1,4 @@
 - pkg:nuget/FixedMathSharp.FluentAssertions@2.1.1
 - pkg:nuget/FixedMathSharp.FluentAssertions@5.0.1
 - pkg:nuget/FixedMathSharp.FluentAssertions@7.0.0
+- pkg:nuget/FixedMathSharp.FluentAssertions@9.1.2
