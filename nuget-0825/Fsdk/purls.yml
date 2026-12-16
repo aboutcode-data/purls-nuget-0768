@@ -91,3 +91,4 @@
 - pkg:nuget/Fsdk@0.9.99
 - pkg:nuget/Fsdk@0.9.99--date20260615-1007.git-0e932e5
 - pkg:nuget/Fsdk@0.9.99--date20260616-0908.git-5bca818
+- pkg:nuget/Fsdk@0.9.99.1--date20261216-0413.git-2a07b7c
