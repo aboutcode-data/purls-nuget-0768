@@ -3,3 +3,4 @@
 - pkg:nuget/DotCov.Tool.linux-arm64@3.0.1
 - pkg:nuget/DotCov.Tool.linux-arm64@4.3.0
 - pkg:nuget/DotCov.Tool.linux-arm64@4.7.1
+- pkg:nuget/DotCov.Tool.linux-arm64@4.8.1
