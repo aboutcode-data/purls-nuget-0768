@@ -59,6 +59,7 @@
 - pkg:nuget/Nethereum@0.95.0--date20210125-0551.git-05a29e9
 - pkg:nuget/Nethereum@0.95.0--date20240303-0457.git-abe1e28
 - pkg:nuget/Nethereum@0.99.0--date20240303-0535.git-f0bc8be
+- pkg:nuget/Nethereum@0.99.0--date20261214-0359.git-13a124c
 - pkg:nuget/Nethereum@3.99.0--date20231003-1014.git-ce92477
 - pkg:nuget/Nethereum@3.99.0--date20231003-1108.git-f84e56d
 - pkg:nuget/Nethereum@3.99.0--date20231003-1121.git-683ea89
