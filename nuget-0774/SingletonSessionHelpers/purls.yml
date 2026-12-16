@@ -268,6 +268,8 @@
 - pkg:nuget/SingletonSessionHelpers@2.0.43%2Bbuild.72
 - pkg:nuget/SingletonSessionHelpers@2.0.44%2Bbuild.73
 - pkg:nuget/SingletonSessionHelpers@2.0.45%2Bbuild.74
+- pkg:nuget/SingletonSessionHelpers@2.0.452%2Bbuild.20261215142141.050383d
+- pkg:nuget/SingletonSessionHelpers@2.0.453%2Bbuild.20261215142907.9b66d0d
 - pkg:nuget/SingletonSessionHelpers@2.0.46%2Bbuild.75
 - pkg:nuget/SingletonSessionHelpers@2.0.47%2Bbuild.76
 - pkg:nuget/SingletonSessionHelpers@2.0.48%2Bbuild.77
