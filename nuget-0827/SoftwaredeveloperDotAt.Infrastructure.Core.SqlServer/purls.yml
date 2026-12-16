@@ -75,6 +75,7 @@
 - pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.10
 - pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.12
 - pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.24
+- pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.25
 - pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.3
 - pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.6
 - pkg:nuget/SoftwaredeveloperDotAt.Infrastructure.Core.SqlServer@10.0.0.8
