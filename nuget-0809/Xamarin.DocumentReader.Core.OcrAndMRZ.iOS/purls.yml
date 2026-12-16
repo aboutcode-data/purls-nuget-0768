@@ -83,6 +83,7 @@
 - pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.11.4025-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.11.4055-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.11.4070-rc
+- pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.12.4252-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.2.1867-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.3.1962-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.OcrAndMRZ.iOS@9.3.2117
