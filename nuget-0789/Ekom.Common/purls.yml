@@ -679,3 +679,5 @@
 - pkg:nuget/Ekom.Common@1.4.33
 - pkg:nuget/Ekom.Common@1.4.5
 - pkg:nuget/Ekom.Common@1.5.1
+- pkg:nuget/Ekom.Common@1.6.0
+- pkg:nuget/Ekom.Common@1.6.1
