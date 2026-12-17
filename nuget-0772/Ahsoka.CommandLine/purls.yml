@@ -868,3 +868,4 @@
 - pkg:nuget/Ahsoka.CommandLine@5.9.1-zzz-develop.14
 - pkg:nuget/Ahsoka.CommandLine@5.9.1-zzz-develop.3
 - pkg:nuget/Ahsoka.CommandLine@5.9.1-zzz-develop.8
+- pkg:nuget/Ahsoka.CommandLine@6.3.0
