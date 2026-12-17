@@ -501,12 +501,14 @@
 - pkg:nuget/JetBrains.Platform.Core.Shell@262.0.20260924.171539
 - pkg:nuget/JetBrains.Platform.Core.Shell@262.0.20261030.11458
 - pkg:nuget/JetBrains.Platform.Core.Shell@262.0.20261112.103100
+- pkg:nuget/JetBrains.Platform.Core.Shell@262.0.20261216.64342
 - pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261015.211845-eap07
 - pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261023.64707-eap08
 - pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261104.125801-rc01
 - pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261117.74344
 - pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261122.185954
 - pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261202.122202
+- pkg:nuget/JetBrains.Platform.Core.Shell@263.0.20261216.152700
 - pkg:nuget/JetBrains.Platform.Core.Shell@6.0.20141127.170208-eap9
 - pkg:nuget/JetBrains.Platform.Core.Shell@6.0.20141201.150135-eap10
 - pkg:nuget/JetBrains.Platform.Core.Shell@6.0.20141204.190142
