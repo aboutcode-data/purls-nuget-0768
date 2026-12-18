@@ -50,3 +50,6 @@
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration.v3@19.237.1
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration.v3@19.237.2
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration.v3@19.240.0
+- pkg:nuget/Cratis.Chronicle.XUnit.Integration.v3@19.242.1
+- pkg:nuget/Cratis.Chronicle.XUnit.Integration.v3@19.248.0
+- pkg:nuget/Cratis.Chronicle.XUnit.Integration.v3@19.250.1
