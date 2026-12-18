@@ -30,3 +30,5 @@
 - pkg:nuget/TUnit.Aspire@1.88.3
 - pkg:nuget/TUnit.Aspire@1.90.3
 - pkg:nuget/TUnit.Aspire@1.91.1
+- pkg:nuget/TUnit.Aspire@1.95.2
+- pkg:nuget/TUnit.Aspire@1.95.3
