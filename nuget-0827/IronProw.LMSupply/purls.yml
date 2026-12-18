@@ -8,6 +8,7 @@
 - pkg:nuget/IronProw.LMSupply@0.2.6
 - pkg:nuget/IronProw.LMSupply@0.21.1
 - pkg:nuget/IronProw.LMSupply@0.25.1
+- pkg:nuget/IronProw.LMSupply@0.25.2
 - pkg:nuget/IronProw.LMSupply@0.3.13
 - pkg:nuget/IronProw.LMSupply@0.3.36
 - pkg:nuget/IronProw.LMSupply@0.3.38
