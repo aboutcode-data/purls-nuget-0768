@@ -6,3 +6,4 @@
 - pkg:nuget/NymBroker.Idempotency.MySql@0.24.0
 - pkg:nuget/NymBroker.Idempotency.MySql@0.27.0
 - pkg:nuget/NymBroker.Idempotency.MySql@0.31.0
+- pkg:nuget/NymBroker.Idempotency.MySql@0.32.0
