@@ -51,6 +51,7 @@
 - pkg:nuget/PdfTools.PdfOptimize@6.27.16
 - pkg:nuget/PdfTools.PdfOptimize@6.27.19
 - pkg:nuget/PdfTools.PdfOptimize@6.27.2
+- pkg:nuget/PdfTools.PdfOptimize@6.27.22
 - pkg:nuget/PdfTools.PdfOptimize@6.27.3
 - pkg:nuget/PdfTools.PdfOptimize@6.27.4
 - pkg:nuget/PdfTools.PdfOptimize@6.27.5
