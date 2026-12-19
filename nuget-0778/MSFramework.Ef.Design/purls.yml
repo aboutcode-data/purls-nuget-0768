@@ -176,4 +176,5 @@
 - pkg:nuget/MSFramework.Ef.Design@0.15.4-beta63
 - pkg:nuget/MSFramework.Ef.Design@0.15.4-beta73
 - pkg:nuget/MSFramework.Ef.Design@0.15.4-beta79
+- pkg:nuget/MSFramework.Ef.Design@0.15.5-beta06
 - pkg:nuget/MSFramework.Ef.Design@1.0.0
