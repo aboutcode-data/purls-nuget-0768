@@ -5,6 +5,10 @@
 - pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.120
 - pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.133
 - pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.136
+- pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.149
+- pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.154
+- pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.161
+- pkg:nuget/Soenneker.Copper.OpenApiClientUtil@11.0.168
 - pkg:nuget/Soenneker.Copper.OpenApiClientUtil@4.0.11
 - pkg:nuget/Soenneker.Copper.OpenApiClientUtil@4.0.12
 - pkg:nuget/Soenneker.Copper.OpenApiClientUtil@4.0.19
