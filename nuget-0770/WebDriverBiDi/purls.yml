@@ -28,6 +28,7 @@
 - pkg:nuget/WebDriverBiDi@0.0.5
 - pkg:nuget/WebDriverBiDi@0.0.6
 - pkg:nuget/WebDriverBiDi@0.0.61
+- pkg:nuget/WebDriverBiDi@0.0.66
 - pkg:nuget/WebDriverBiDi@0.0.7
 - pkg:nuget/WebDriverBiDi@0.0.8
 - pkg:nuget/WebDriverBiDi@0.0.9
