@@ -146,4 +146,5 @@
 - pkg:nuget/Packata.Core@1.59.0
 - pkg:nuget/Packata.Core@1.6.0
 - pkg:nuget/Packata.Core@1.62.0
+- pkg:nuget/Packata.Core@1.65.0
 - pkg:nuget/Packata.Core@1.7.0
