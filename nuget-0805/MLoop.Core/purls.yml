@@ -6,4 +6,5 @@
 - pkg:nuget/MLoop.Core@0.51.0
 - pkg:nuget/MLoop.Core@0.55.2
 - pkg:nuget/MLoop.Core@0.57.1
+- pkg:nuget/MLoop.Core@0.59.0
 - pkg:nuget/MLoop.Core@1.0.0
