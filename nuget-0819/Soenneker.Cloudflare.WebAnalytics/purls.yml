@@ -17,6 +17,9 @@
 - pkg:nuget/Soenneker.Cloudflare.WebAnalytics@11.0.661
 - pkg:nuget/Soenneker.Cloudflare.WebAnalytics@11.0.666
 - pkg:nuget/Soenneker.Cloudflare.WebAnalytics@11.0.673
+- pkg:nuget/Soenneker.Cloudflare.WebAnalytics@11.0.683
+- pkg:nuget/Soenneker.Cloudflare.WebAnalytics@11.0.684
+- pkg:nuget/Soenneker.Cloudflare.WebAnalytics@11.0.685
 - pkg:nuget/Soenneker.Cloudflare.WebAnalytics@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.WebAnalytics@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.WebAnalytics@3.0.100
