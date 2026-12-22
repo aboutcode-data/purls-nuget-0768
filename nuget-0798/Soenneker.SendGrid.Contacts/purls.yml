@@ -21,6 +21,9 @@
 - pkg:nuget/Soenneker.SendGrid.Contacts@11.0.3661
 - pkg:nuget/Soenneker.SendGrid.Contacts@11.0.3666
 - pkg:nuget/Soenneker.SendGrid.Contacts@11.0.3674
+- pkg:nuget/Soenneker.SendGrid.Contacts@11.0.3679
+- pkg:nuget/Soenneker.SendGrid.Contacts@11.0.3681
+- pkg:nuget/Soenneker.SendGrid.Contacts@11.0.3682
 - pkg:nuget/Soenneker.SendGrid.Contacts@2.1.10
 - pkg:nuget/Soenneker.SendGrid.Contacts@2.1.100
 - pkg:nuget/Soenneker.SendGrid.Contacts@2.1.1000
