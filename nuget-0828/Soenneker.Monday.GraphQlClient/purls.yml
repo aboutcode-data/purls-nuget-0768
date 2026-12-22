@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Monday.GraphQlClient@11.0.146
 - pkg:nuget/Soenneker.Monday.GraphQlClient@11.0.149
 - pkg:nuget/Soenneker.Monday.GraphQlClient@11.0.154
+- pkg:nuget/Soenneker.Monday.GraphQlClient@11.0.161
 - pkg:nuget/Soenneker.Monday.GraphQlClient@4.0.10
 - pkg:nuget/Soenneker.Monday.GraphQlClient@4.0.100
 - pkg:nuget/Soenneker.Monday.GraphQlClient@4.0.101
