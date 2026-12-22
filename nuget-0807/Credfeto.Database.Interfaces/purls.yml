@@ -1196,6 +1196,8 @@
 - pkg:nuget/Credfeto.Database.Interfaces@1.2.251.3214-main
 - pkg:nuget/Credfeto.Database.Interfaces@1.2.251.3215-main
 - pkg:nuget/Credfeto.Database.Interfaces@1.2.251.3216-main
+- pkg:nuget/Credfeto.Database.Interfaces@1.2.251.3235-main
+- pkg:nuget/Credfeto.Database.Interfaces@1.2.251.3238-main
 - pkg:nuget/Credfeto.Database.Interfaces@1.2.26.703-main
 - pkg:nuget/Credfeto.Database.Interfaces@1.2.26.704-main
 - pkg:nuget/Credfeto.Database.Interfaces@1.2.26.705-main
