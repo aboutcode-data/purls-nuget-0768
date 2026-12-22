@@ -136,6 +136,8 @@
 - pkg:nuget/Benevia.Core.DataGenerator@0.10.5-ci.922
 - pkg:nuget/Benevia.Core.DataGenerator@0.10.5-ci.926
 - pkg:nuget/Benevia.Core.DataGenerator@0.10.5-ci.930
+- pkg:nuget/Benevia.Core.DataGenerator@0.10.5-ci.935
+- pkg:nuget/Benevia.Core.DataGenerator@0.10.5-ci.940
 - pkg:nuget/Benevia.Core.DataGenerator@0.8.1
 - pkg:nuget/Benevia.Core.DataGenerator@0.8.1-ci.12
 - pkg:nuget/Benevia.Core.DataGenerator@0.8.3
