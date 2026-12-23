@@ -60,6 +60,7 @@
 - pkg:nuget/OCI.DotNetSDK.Autoscaling@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Autoscaling@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Autoscaling@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Autoscaling@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Autoscaling@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Autoscaling@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Autoscaling@17.1.0
