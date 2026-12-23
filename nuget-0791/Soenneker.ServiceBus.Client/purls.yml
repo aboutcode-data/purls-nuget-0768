@@ -146,6 +146,7 @@
 - pkg:nuget/Soenneker.ServiceBus.Client@11.0.1748
 - pkg:nuget/Soenneker.ServiceBus.Client@11.0.1750
 - pkg:nuget/Soenneker.ServiceBus.Client@11.0.1753
+- pkg:nuget/Soenneker.ServiceBus.Client@11.0.1761
 - pkg:nuget/Soenneker.ServiceBus.Client@2.0.1
 - pkg:nuget/Soenneker.ServiceBus.Client@2.0.144
 - pkg:nuget/Soenneker.ServiceBus.Client@2.0.145
