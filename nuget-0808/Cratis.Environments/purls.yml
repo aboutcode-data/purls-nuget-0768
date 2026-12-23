@@ -21,3 +21,5 @@
 - pkg:nuget/Cratis.Environments@3.180.0
 - pkg:nuget/Cratis.Environments@3.185.0
 - pkg:nuget/Cratis.Environments@3.186.0
+- pkg:nuget/Cratis.Environments@3.187.3
+- pkg:nuget/Cratis.Environments@3.187.4
