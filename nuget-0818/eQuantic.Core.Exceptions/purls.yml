@@ -54,3 +54,4 @@
 - pkg:nuget/eQuantic.Core.Exceptions@1.9.2
 - pkg:nuget/eQuantic.Core.Exceptions@1.9.3
 - pkg:nuget/eQuantic.Core.Exceptions@6.0.0
+- pkg:nuget/eQuantic.Core.Exceptions@7.4.0
