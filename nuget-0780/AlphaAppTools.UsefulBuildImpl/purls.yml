@@ -25,6 +25,7 @@
 - pkg:nuget/AlphaAppTools.UsefulBuildImpl@10.6.2
 - pkg:nuget/AlphaAppTools.UsefulBuildImpl@10.6.7
 - pkg:nuget/AlphaAppTools.UsefulBuildImpl@10.7.2
+- pkg:nuget/AlphaAppTools.UsefulBuildImpl@10.7.3
 - pkg:nuget/AlphaAppTools.UsefulBuildImpl@8.0.0
 - pkg:nuget/AlphaAppTools.UsefulBuildImpl@8.0.1
 - pkg:nuget/AlphaAppTools.UsefulBuildImpl@8.1.0
