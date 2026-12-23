@@ -60,6 +60,7 @@
 - pkg:nuget/Vostok.ZooKeeper.Client@0.1.15-pre000040
 - pkg:nuget/Vostok.ZooKeeper.Client@0.1.15-pre000041
 - pkg:nuget/Vostok.ZooKeeper.Client@0.1.15-pre000044
+- pkg:nuget/Vostok.ZooKeeper.Client@0.1.17
 - pkg:nuget/Vostok.ZooKeeper.Client@0.1.2
 - pkg:nuget/Vostok.ZooKeeper.Client@0.1.2-pre000131
 - pkg:nuget/Vostok.ZooKeeper.Client@0.1.2-pre000141
