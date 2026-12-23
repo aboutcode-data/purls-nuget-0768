@@ -1446,6 +1446,7 @@
 - pkg:nuget/PnP.Framework@1.22.37-nightly
 - pkg:nuget/PnP.Framework@1.22.39-nightly
 - pkg:nuget/PnP.Framework@1.22.40-nightly
+- pkg:nuget/PnP.Framework@1.22.47-nightly
 - pkg:nuget/PnP.Framework@1.22.5-nightly
 - pkg:nuget/PnP.Framework@1.22.7-nightly
 - pkg:nuget/PnP.Framework@1.3.0
