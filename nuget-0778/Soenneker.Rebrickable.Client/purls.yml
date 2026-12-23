@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.Rebrickable.Client@11.0.386
 - pkg:nuget/Soenneker.Rebrickable.Client@11.0.392
 - pkg:nuget/Soenneker.Rebrickable.Client@11.0.393
+- pkg:nuget/Soenneker.Rebrickable.Client@11.0.400
 - pkg:nuget/Soenneker.Rebrickable.Client@3.0.1
 - pkg:nuget/Soenneker.Rebrickable.Client@3.0.10
 - pkg:nuget/Soenneker.Rebrickable.Client@3.0.11
