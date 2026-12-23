@@ -6,4 +6,6 @@
 - pkg:nuget/kokos-me-dotnet-evodoc-sign.Shared@1.0.0-feature.feature-implementazione-webapi.8
 - pkg:nuget/kokos-me-dotnet-evodoc-sign.Shared@1.0.0-feature.supporto-docker.1
 - pkg:nuget/kokos-me-dotnet-evodoc-sign.Shared@1.0.0-feature.trusted-publishing.0
+- pkg:nuget/kokos-me-dotnet-evodoc-sign.Shared@1.2.1-dev-0
+- pkg:nuget/kokos-me-dotnet-evodoc-sign.Shared@1.2.1-dev-1
 - pkg:nuget/kokos-me-dotnet-evodoc-sign.Shared@1.2.1-feature.fix-876-company-lookup-solo-fatture.877
