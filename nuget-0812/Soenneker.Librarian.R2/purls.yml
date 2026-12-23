@@ -50,6 +50,7 @@
 - pkg:nuget/Soenneker.Librarian.R2@11.0.400
 - pkg:nuget/Soenneker.Librarian.R2@11.0.401
 - pkg:nuget/Soenneker.Librarian.R2@11.0.405
+- pkg:nuget/Soenneker.Librarian.R2@11.0.431
 - pkg:nuget/Soenneker.Librarian.R2@4.0.100
 - pkg:nuget/Soenneker.Librarian.R2@4.0.108
 - pkg:nuget/Soenneker.Librarian.R2@4.0.24
