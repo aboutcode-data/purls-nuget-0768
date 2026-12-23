@@ -1,3 +1,4 @@
 - pkg:nuget/XDevPlatform.Xdk@0.3.2
 - pkg:nuget/XDevPlatform.Xdk@0.6.0
 - pkg:nuget/XDevPlatform.Xdk@0.7.1
+- pkg:nuget/XDevPlatform.Xdk@0.9.3
