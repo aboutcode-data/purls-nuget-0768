@@ -37,6 +37,7 @@
 - pkg:nuget/Bogoware.Monads@11.3.0
 - pkg:nuget/Bogoware.Monads@11.3.1
 - pkg:nuget/Bogoware.Monads@11.3.2
+- pkg:nuget/Bogoware.Monads@11.5.1
 - pkg:nuget/Bogoware.Monads@8.0.0
 - pkg:nuget/Bogoware.Monads@8.0.1
 - pkg:nuget/Bogoware.Monads@8.0.2
