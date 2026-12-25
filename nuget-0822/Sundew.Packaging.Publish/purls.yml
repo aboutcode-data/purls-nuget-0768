@@ -9,6 +9,7 @@
 - pkg:nuget/Sundew.Packaging.Publish@10.0.17
 - pkg:nuget/Sundew.Packaging.Publish@10.0.18-u20261121-224050-ci
 - pkg:nuget/Sundew.Packaging.Publish@10.0.2%2B643877f556
+- pkg:nuget/Sundew.Packaging.Publish@10.0.20
 - pkg:nuget/Sundew.Packaging.Publish@10.0.3%2Bfdbaa4ae2d
 - pkg:nuget/Sundew.Packaging.Publish@10.0.4%2B05adecff30
 - pkg:nuget/Sundew.Packaging.Publish@10.0.4-u20231214-232925-ci%2Ba825f36be4
