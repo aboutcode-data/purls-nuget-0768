@@ -9,3 +9,4 @@
 - pkg:nuget/MessagingApi.SendGrid@4.0.1
 - pkg:nuget/MessagingApi.SendGrid@5.0.0
 - pkg:nuget/MessagingApi.SendGrid@5.0.1
+- pkg:nuget/MessagingApi.SendGrid@7.1.1
