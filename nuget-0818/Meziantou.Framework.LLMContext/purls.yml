@@ -1,1 +1,2 @@
 - pkg:nuget/Meziantou.Framework.LLMContext@2.0.0
+- pkg:nuget/Meziantou.Framework.LLMContext@2.0.5
