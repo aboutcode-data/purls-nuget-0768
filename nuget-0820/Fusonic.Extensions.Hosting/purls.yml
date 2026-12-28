@@ -1,4 +1,5 @@
 - pkg:nuget/Fusonic.Extensions.Hosting@10.0.0-rc.1
+- pkg:nuget/Fusonic.Extensions.Hosting@11.2.0
 - pkg:nuget/Fusonic.Extensions.Hosting@5.1.0
 - pkg:nuget/Fusonic.Extensions.Hosting@5.1.1
 - pkg:nuget/Fusonic.Extensions.Hosting@5.1.1-alpha.1
