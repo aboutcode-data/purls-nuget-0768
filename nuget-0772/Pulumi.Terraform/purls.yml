@@ -195,3 +195,5 @@
 - pkg:nuget/Pulumi.Terraform@6.3.0-alpha.1797723128
 - pkg:nuget/Pulumi.Terraform@6.3.0-alpha.1797752070
 - pkg:nuget/Pulumi.Terraform@6.3.0-alpha.1798010390
+- pkg:nuget/Pulumi.Terraform@6.3.0-alpha.1798442057
+- pkg:nuget/Pulumi.Terraform@6.3.0-alpha.1798442722
