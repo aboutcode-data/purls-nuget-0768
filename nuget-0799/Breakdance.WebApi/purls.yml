@@ -2,6 +2,7 @@
 - pkg:nuget/Breakdance.WebApi@1.0.0-CI-20190102-175956
 - pkg:nuget/Breakdance.WebApi@1.0.0-beta1
 - pkg:nuget/Breakdance.WebApi@1.0.0-beta1.1
+- pkg:nuget/Breakdance.WebApi@10.0.1
 - pkg:nuget/Breakdance.WebApi@2.0.0
 - pkg:nuget/Breakdance.WebApi@2.0.0-CI-20181222-024114
 - pkg:nuget/Breakdance.WebApi@2.0.0-CI-20190102-180752
