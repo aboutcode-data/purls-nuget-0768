@@ -2,6 +2,12 @@
 - pkg:nuget/Soenneker.Asana.HttpClients@11.0.169
 - pkg:nuget/Soenneker.Asana.HttpClients@11.0.171
 - pkg:nuget/Soenneker.Asana.HttpClients@11.0.185
+- pkg:nuget/Soenneker.Asana.HttpClients@11.0.188
+- pkg:nuget/Soenneker.Asana.HttpClients@11.0.189
+- pkg:nuget/Soenneker.Asana.HttpClients@11.0.198
+- pkg:nuget/Soenneker.Asana.HttpClients@11.0.201
+- pkg:nuget/Soenneker.Asana.HttpClients@11.0.222
+- pkg:nuget/Soenneker.Asana.HttpClients@11.0.239
 - pkg:nuget/Soenneker.Asana.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Asana.HttpClients@4.0.110
 - pkg:nuget/Soenneker.Asana.HttpClients@4.0.114
