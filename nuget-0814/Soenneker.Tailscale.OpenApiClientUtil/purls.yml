@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@11.0.176
 - pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@11.0.177
 - pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@11.0.180
+- pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@11.0.194
 - pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@4.0.14
 - pkg:nuget/Soenneker.Tailscale.OpenApiClientUtil@4.0.17
