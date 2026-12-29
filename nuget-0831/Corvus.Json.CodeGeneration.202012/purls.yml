@@ -186,4 +186,5 @@
 - pkg:nuget/Corvus.Json.CodeGeneration.202012@5.7.5
 - pkg:nuget/Corvus.Json.CodeGeneration.202012@5.7.7
 - pkg:nuget/Corvus.Json.CodeGeneration.202012@5.8.16
+- pkg:nuget/Corvus.Json.CodeGeneration.202012@5.8.19
 - pkg:nuget/Corvus.Json.CodeGeneration.202012@5.8.5
