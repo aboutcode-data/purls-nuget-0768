@@ -76,6 +76,7 @@
 - pkg:nuget/Soenneker.Utils.AsyncSingleton@11.0.905
 - pkg:nuget/Soenneker.Utils.AsyncSingleton@11.0.917
 - pkg:nuget/Soenneker.Utils.AsyncSingleton@11.0.920
+- pkg:nuget/Soenneker.Utils.AsyncSingleton@11.0.934
 - pkg:nuget/Soenneker.Utils.AsyncSingleton@2.0.1
 - pkg:nuget/Soenneker.Utils.AsyncSingleton@2.0.2
 - pkg:nuget/Soenneker.Utils.AsyncSingleton@2.0.76
