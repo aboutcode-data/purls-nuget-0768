@@ -18,3 +18,4 @@
 - pkg:nuget/SEO.OrchardCore@2.1.8
 - pkg:nuget/SEO.OrchardCore@2.2.0
 - pkg:nuget/SEO.OrchardCore@2.2.1
+- pkg:nuget/SEO.OrchardCore@3.0.2
