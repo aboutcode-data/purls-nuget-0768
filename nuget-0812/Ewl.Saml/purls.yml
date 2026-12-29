@@ -261,3 +261,5 @@
 - pkg:nuget/Ewl.Saml@86.0.0-pr00567
 - pkg:nuget/Ewl.Saml@87.0.0-pr00571
 - pkg:nuget/Ewl.Saml@87.0.0-pr00574
+- pkg:nuget/Ewl.Saml@87.0.0-pr00579
+- pkg:nuget/Ewl.Saml@87.0.0-pr00580
