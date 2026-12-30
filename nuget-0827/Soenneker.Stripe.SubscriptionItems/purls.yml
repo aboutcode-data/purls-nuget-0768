@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.Stripe.SubscriptionItems@11.0.439
 - pkg:nuget/Soenneker.Stripe.SubscriptionItems@11.0.442
 - pkg:nuget/Soenneker.Stripe.SubscriptionItems@11.0.445
+- pkg:nuget/Soenneker.Stripe.SubscriptionItems@11.0.455
 - pkg:nuget/Soenneker.Stripe.SubscriptionItems@3.0.1
 - pkg:nuget/Soenneker.Stripe.SubscriptionItems@3.0.10
 - pkg:nuget/Soenneker.Stripe.SubscriptionItems@3.0.11
