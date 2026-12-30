@@ -15,6 +15,7 @@
 - pkg:nuget/VirtoCommerce.PaymentModule.Core@3.1004.1
 - pkg:nuget/VirtoCommerce.PaymentModule.Core@3.1010.3
 - pkg:nuget/VirtoCommerce.PaymentModule.Core@3.1012.0-alpha.334-vcst-6507
+- pkg:nuget/VirtoCommerce.PaymentModule.Core@3.1019.0-alpha.362-vcst-6507
 - pkg:nuget/VirtoCommerce.PaymentModule.Core@3.2.0
 - pkg:nuget/VirtoCommerce.PaymentModule.Core@3.2.0-alpha.55
 - pkg:nuget/VirtoCommerce.PaymentModule.Core@3.200.0
