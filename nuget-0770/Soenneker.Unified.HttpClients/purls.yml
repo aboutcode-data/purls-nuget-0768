@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Unified.HttpClients@11.0.233
 - pkg:nuget/Soenneker.Unified.HttpClients@11.0.237
 - pkg:nuget/Soenneker.Unified.HttpClients@11.0.239
+- pkg:nuget/Soenneker.Unified.HttpClients@11.0.243
 - pkg:nuget/Soenneker.Unified.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Unified.HttpClients@4.0.114
 - pkg:nuget/Soenneker.Unified.HttpClients@4.0.115
