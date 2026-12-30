@@ -3,3 +3,4 @@
 - pkg:nuget/NetKernel.DotNetForge@2.0.2
 - pkg:nuget/NetKernel.DotNetForge@2.1.2
 - pkg:nuget/NetKernel.DotNetForge@2.1.4
+- pkg:nuget/NetKernel.DotNetForge@2.1.6
