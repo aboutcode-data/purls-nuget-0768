@@ -290,5 +290,6 @@
 - pkg:nuget/ZakmCommonLib@2.4.0
 - pkg:nuget/ZakmCommonLib@2.4.13
 - pkg:nuget/ZakmCommonLib@2.4.14
+- pkg:nuget/ZakmCommonLib@2.4.19
 - pkg:nuget/ZakmCommonLib@2.4.5
 - pkg:nuget/ZakmCommonLib@2.4.9
