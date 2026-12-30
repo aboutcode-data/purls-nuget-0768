@@ -10,3 +10,5 @@
 - pkg:nuget/HexDB.EntityFrameworkCore@2.5.9
 - pkg:nuget/HexDB.EntityFrameworkCore@2.7.3
 - pkg:nuget/HexDB.EntityFrameworkCore@2.9.0
+- pkg:nuget/HexDB.EntityFrameworkCore@3.2.5
+- pkg:nuget/HexDB.EntityFrameworkCore@3.3.3
