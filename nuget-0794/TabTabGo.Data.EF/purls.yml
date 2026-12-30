@@ -43,3 +43,4 @@
 - pkg:nuget/TabTabGo.Data.EF@8.0.0-alpha.8
 - pkg:nuget/TabTabGo.Data.EF@8.0.1-alpha-00
 - pkg:nuget/TabTabGo.Data.EF@8.0.1-alpha-01
+- pkg:nuget/TabTabGo.Data.EF@8.0.2
