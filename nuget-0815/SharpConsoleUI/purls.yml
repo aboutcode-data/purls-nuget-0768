@@ -13,6 +13,9 @@
 - pkg:nuget/SharpConsoleUI@2.10.13
 - pkg:nuget/SharpConsoleUI@2.10.7
 - pkg:nuget/SharpConsoleUI@2.10.8
+- pkg:nuget/SharpConsoleUI@2.15.0
+- pkg:nuget/SharpConsoleUI@2.16.1
+- pkg:nuget/SharpConsoleUI@2.16.2
 - pkg:nuget/SharpConsoleUI@2.4.13
 - pkg:nuget/SharpConsoleUI@2.4.34
 - pkg:nuget/SharpConsoleUI@2.4.48
