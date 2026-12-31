@@ -14,6 +14,7 @@
 - pkg:nuget/DevExpress.Web.Dashboard@26.1.5-pre-26248
 - pkg:nuget/DevExpress.Web.Dashboard@26.1.6-pre-26277
 - pkg:nuget/DevExpress.Web.Dashboard@26.1.6-pre-26304
+- pkg:nuget/DevExpress.Web.Dashboard@26.1.8-pre-26360
 - pkg:nuget/DevExpress.Web.Dashboard@26.2.2-beta
 - pkg:nuget/DevExpress.Web.Dashboard@26.2.3
 - pkg:nuget/DevExpress.Web.Dashboard@26.2.4-pre-26360
