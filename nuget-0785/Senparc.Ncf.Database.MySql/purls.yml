@@ -74,4 +74,5 @@
 - pkg:nuget/Senparc.Ncf.Database.MySql@0.7.3-beta6
 - pkg:nuget/Senparc.Ncf.Database.MySql@0.8.0-beta6
 - pkg:nuget/Senparc.Ncf.Database.MySql@0.9.2-beta6
+- pkg:nuget/Senparc.Ncf.Database.MySql@1.0.2-preview.3
 - pkg:nuget/Senparc.Ncf.Database.MySql@10.8.4250-official

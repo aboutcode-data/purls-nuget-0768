@@ -75,4 +75,5 @@
 - pkg:nuget/Senparc.Ncf.Utility@0.7.3-beta6
 - pkg:nuget/Senparc.Ncf.Utility@0.8.0-beta6
 - pkg:nuget/Senparc.Ncf.Utility@0.9.1-beta6
+- pkg:nuget/Senparc.Ncf.Utility@1.1.0-preview.2
 - pkg:nuget/Senparc.Ncf.Utility@10.8.4250-official
