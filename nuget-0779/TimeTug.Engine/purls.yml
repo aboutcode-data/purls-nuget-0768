@@ -5,3 +5,5 @@
 - pkg:nuget/TimeTug.Engine@2.1.5
 - pkg:nuget/TimeTug.Engine@3.4.2
 - pkg:nuget/TimeTug.Engine@3.4.5
+- pkg:nuget/TimeTug.Engine@3.5.3
+- pkg:nuget/TimeTug.Engine@3.5.4
