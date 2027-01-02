@@ -185,6 +185,7 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.845.2-alpha.2
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.860.8-alpha.6
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.860.8-alpha.9
+- pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.8901.0
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.9.10-alpha.47
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.9.3
 - pkg:nuget/SoftwareExtravaganza.Whizbang.CLI@0.9.4
