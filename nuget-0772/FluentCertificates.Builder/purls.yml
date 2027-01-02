@@ -23,6 +23,7 @@
 - pkg:nuget/FluentCertificates.Builder@0.26.1-ci.3
 - pkg:nuget/FluentCertificates.Builder@0.26.1-ci.7
 - pkg:nuget/FluentCertificates.Builder@0.26.1-ci.9
+- pkg:nuget/FluentCertificates.Builder@0.28.1-ci.94
 - pkg:nuget/FluentCertificates.Builder@0.3.0
 - pkg:nuget/FluentCertificates.Builder@0.3.1
 - pkg:nuget/FluentCertificates.Builder@0.3.2
