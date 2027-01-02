@@ -9,5 +9,7 @@
 - pkg:nuget/Aiursoft.DMS.Agent@1.59.0
 - pkg:nuget/Aiursoft.DMS.Agent@1.60.0
 - pkg:nuget/Aiursoft.DMS.Agent@1.65.1
+- pkg:nuget/Aiursoft.DMS.Agent@1.66.0
+- pkg:nuget/Aiursoft.DMS.Agent@1.67.1
 - pkg:nuget/Aiursoft.DMS.Agent@1.9.2
 - pkg:nuget/Aiursoft.DMS.Agent@1.9.5
